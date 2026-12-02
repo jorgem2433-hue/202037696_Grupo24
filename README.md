@@ -25,6 +25,6 @@ python alerta_sobrecorriente.py
 
 ## Integrantes y roles
 
-- Jorge Armando Marín - (rol por definir)
+- Jorge Armando Marín - (Lider de integracion y Revisor de calidad)
 - (integrante 2) - (rol)
 - (integrante 3) - (rol)
