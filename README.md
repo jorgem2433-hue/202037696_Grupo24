@@ -14,6 +14,9 @@ snake_case y líneas de máximo 79 caracteres).
 | `control_presion_gas.py` | Tarea 2 | Control de presión en red de gas natural (sensor XMLP010BC71F) | Jorge Armando Marín |
 | `consulta_sdm630.py` | Tarea 3 | Mapa de registros del analizador SDM630 y consulta segura con `.get()` | Jorge Armando Marín |
 | `alerta_sobrecorriente.py` | Tarea 4 | Detección de sobrecorriente optimizada (1.23 ms a 62.9 µs) | Jorge Armando Marín |
+control_bombeo_hidroelectrico.py | Tarea 2 | Control de nivel en sistema de bombeo hidroeléctrico | Daniel Humberto Arenas |
+| consulta_bme680.py | Tarea 3 | Mapa de registros del sensor BME680 y consulta segura | Daniel Humberto Arenas |
+
 
 ## Cómo ejecutar
 
