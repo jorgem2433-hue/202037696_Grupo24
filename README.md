@@ -31,4 +31,4 @@ python alerta_sobrecorriente.py
 
 - Jorge Armando Marín - (Lider de integracion y Revisor de calidad)
 - (integrante 2) - (rol)
-- (integrante 3) - (rol)
+- (Mateo Galeano Isaza) - (Redactor tecnico)
