@@ -16,7 +16,8 @@ snake_case y líneas de máximo 79 caracteres).
 | `alerta_sobrecorriente.py` | Tarea 4 | Detección de sobrecorriente optimizada (1.23 ms a 62.9 µs) | Jorge Armando Marín |
 control_bombeo_hidroelectrico.py | Tarea 2 | Control de nivel en sistema de bombeo hidroeléctrico | Daniel Humberto Arenas |
 | consulta_bme680.py | Tarea 3 | Mapa de registros del sensor BME680 y consulta segura | Daniel Humberto Arenas |
-
+Gestión de voltaje en banco de baterias.py | Tarea 2 | Gestión de voltaje en banco de baterias| Mateo Galeano Isaza |
+| Escenario 3 - TUF-2000M.py | Tarea 3 | Mapa de registros del sensor TUF-2000M  | Mateo Galeano Isaza 
 
 ## Cómo ejecutar
 
